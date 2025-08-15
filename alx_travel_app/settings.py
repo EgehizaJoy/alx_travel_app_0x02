@@ -12,6 +12,9 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 import environ
 import os
 
+from decouple import config
+CHAPA_SECRET_KEY = config('CHAPA_SECRET_KEY')
+
 env = environ.Env()
 environ.Env.read_env()
 
